@@ -1,5 +1,5 @@
 /* Phrase Trainer — service worker (офлайн-режим) */
-const CACHE = 'phrase-trainer-v2';
+const CACHE = 'phrase-trainer-v4';
 const ASSETS = [
   './',
   './index.html',
