@@ -605,6 +605,589 @@ window.PHRASES_DATA = [
       "ru": "умирать · dye — красить"
      }
     ]
+   },
+   {
+    "id": "games-6",
+    "title": "RPG: интерфейс и персонаж",
+    "items": [
+     {
+      "id": "games-6-0",
+      "en": "New Game",
+      "ru": "Новая игра"
+     },
+     {
+      "id": "games-6-1",
+      "en": "Load Game / Save Game",
+      "ru": "Загрузить / Сохранить игру"
+     },
+     {
+      "id": "games-6-2",
+      "en": "Character Creation",
+      "ru": "Создание персонажа"
+     },
+     {
+      "id": "games-6-3",
+      "en": "Name",
+      "ru": "Имя"
+     },
+     {
+      "id": "games-6-4",
+      "en": "Race",
+      "ru": "Раса"
+     },
+     {
+      "id": "games-6-5",
+      "en": "Gender",
+      "ru": "Пол"
+     },
+     {
+      "id": "games-6-6",
+      "en": "Class",
+      "ru": "Класс"
+     },
+     {
+      "id": "games-6-7",
+      "en": "Appearance",
+      "ru": "Внешность"
+     },
+     {
+      "id": "games-6-8",
+      "en": "Attributes",
+      "ru": "Характеристики"
+     },
+     {
+      "id": "games-6-9",
+      "en": "Health",
+      "ru": "Здоровье"
+     },
+     {
+      "id": "games-6-10",
+      "en": "Magicka / Mana",
+      "ru": "Магия / Мана"
+     },
+     {
+      "id": "games-6-11",
+      "en": "Stamina",
+      "ru": "Выносливость"
+     },
+     {
+      "id": "games-6-12",
+      "en": "Carry Weight",
+      "ru": "Грузоподъёмность"
+     },
+     {
+      "id": "games-6-13",
+      "en": "Level",
+      "ru": "Уровень"
+     },
+     {
+      "id": "games-6-14",
+      "en": "Experience (XP)",
+      "ru": "Опыт"
+     },
+     {
+      "id": "games-6-15",
+      "en": "Skill",
+      "ru": "Навык"
+     },
+     {
+      "id": "games-6-16",
+      "en": "Perk",
+      "ru": "Перк, умение"
+     },
+     {
+      "id": "games-6-17",
+      "en": "Quest Log / Journal",
+      "ru": "Журнал заданий"
+     },
+     {
+      "id": "games-6-18",
+      "en": "Map / World Map",
+      "ru": "Карта / Карта мира"
+     },
+     {
+      "id": "games-6-19",
+      "en": "Fast Travel",
+      "ru": "Быстрое перемещение"
+     },
+     {
+      "id": "games-6-20",
+      "en": "Active Effects",
+      "ru": "Активные эффекты"
+     },
+     {
+      "id": "games-6-21",
+      "en": "Inventory",
+      "ru": "Инвентарь"
+     },
+     {
+      "id": "games-6-22",
+      "en": "Equipment",
+      "ru": "Экипировка"
+     },
+     {
+      "id": "games-6-23",
+      "en": "Equip / Unequip",
+      "ru": "Экипировать / Снять"
+     },
+     {
+      "id": "games-6-24",
+      "en": "Take / Drop",
+      "ru": "Взять / Выбросить"
+     },
+     {
+      "id": "games-6-25",
+      "en": "Use",
+      "ru": "Использовать"
+     },
+     {
+      "id": "games-6-26",
+      "en": "Barter / Trade",
+      "ru": "Торговать"
+     },
+     {
+      "id": "games-6-27",
+      "en": "Buy / Sell",
+      "ru": "Купить / Продать"
+     },
+     {
+      "id": "games-6-28",
+      "en": "Gold / Septims",
+      "ru": "Золото / септимы"
+     },
+     {
+      "id": "games-6-29",
+      "en": "Pause",
+      "ru": "Пауза"
+     },
+     {
+      "id": "games-6-30",
+      "en": "Difficulty",
+      "ru": "Сложность"
+     }
+    ]
+   },
+   {
+    "id": "games-7",
+    "title": "RPG: квесты, бой и диалоги",
+    "items": [
+     {
+      "id": "games-7-0",
+      "en": "Quest Started",
+      "ru": "Задание начато"
+     },
+     {
+      "id": "games-7-1",
+      "en": "Quest Updated",
+      "ru": "Задание обновлено"
+     },
+     {
+      "id": "games-7-2",
+      "en": "Quest Completed",
+      "ru": "Задание выполнено"
+     },
+     {
+      "id": "games-7-3",
+      "en": "Objective Updated",
+      "ru": "Цель обновлена"
+     },
+     {
+      "id": "games-7-4",
+      "en": "New Objective",
+      "ru": "Новая цель"
+     },
+     {
+      "id": "games-7-5",
+      "en": "Talk to…",
+      "ru": "Поговорите с…"
+     },
+     {
+      "id": "games-7-6",
+      "en": "Find…",
+      "ru": "Найдите…"
+     },
+     {
+      "id": "games-7-7",
+      "en": "Go to…",
+      "ru": "Отправляйтесь в…"
+     },
+     {
+      "id": "games-7-8",
+      "en": "Kill…",
+      "ru": "Убейте…"
+     },
+     {
+      "id": "games-7-9",
+      "en": "Collect…",
+      "ru": "Соберите…"
+     },
+     {
+      "id": "games-7-10",
+      "en": "Bring… to…",
+      "ru": "Принесите…"
+     },
+     {
+      "id": "games-7-11",
+      "en": "Return to…",
+      "ru": "Вернитесь к…"
+     },
+     {
+      "id": "games-7-12",
+      "en": "Reward: 100 gold",
+      "ru": "Награда: 100 золота"
+     },
+     {
+      "id": "games-7-13",
+      "en": "Bounty",
+      "ru": "Награда за голову"
+     },
+     {
+      "id": "games-7-14",
+      "en": "Accept",
+      "ru": "Принять"
+     },
+     {
+      "id": "games-7-15",
+      "en": "Decline",
+      "ru": "Отклонить"
+     },
+     {
+      "id": "games-7-16",
+      "en": "What do you need?",
+      "ru": "Что тебе нужно?"
+     },
+     {
+      "id": "games-7-17",
+      "en": "Can I help you?",
+      "ru": "Я могу помочь?"
+     },
+     {
+      "id": "games-7-18",
+      "en": "I need your help.",
+      "ru": "Мне нужна твоя помощь."
+     },
+     {
+      "id": "games-7-19",
+      "en": "I have a job for you.",
+      "ru": "У меня есть для тебя работа."
+     },
+     {
+      "id": "games-7-20",
+      "en": "I'll do it.",
+      "ru": "Я сделаю это."
+     },
+     {
+      "id": "games-7-21",
+      "en": "Consider it done.",
+      "ru": "Считай, что сделано."
+     },
+     {
+      "id": "games-7-22",
+      "en": "I don't have time for this.",
+      "ru": "Мне некогда этим заниматься."
+     },
+     {
+      "id": "games-7-23",
+      "en": "Leave this place.",
+      "ru": "Уходи отсюда."
+     },
+     {
+      "id": "games-7-24",
+      "en": "You're not welcome here.",
+      "ru": "Тебе здесь не рады."
+     },
+     {
+      "id": "games-7-25",
+      "en": "Stop right there, criminal scum!",
+      "ru": "Стой, преступник! (The Elder Scrolls IV: Oblivion)"
+     },
+     {
+      "id": "games-7-26",
+      "en": "Let me guess — someone stole your sweetroll.",
+      "ru": "Дай угадаю — у тебя украли сладкий рулет. (Skyrim)"
+     },
+     {
+      "id": "games-7-27",
+      "en": "I used to be an adventurer like you, then I took an arrow in the knee.",
+      "ru": "Я тоже был искателем приключений, как и ты, а потом мне прострелили колено. (Skyrim)"
+     },
+     {
+      "id": "games-7-28",
+      "en": "Watch the skies, traveler.",
+      "ru": "Следи за небом, путник. (Skyrim)"
+     },
+     {
+      "id": "games-7-29",
+      "en": "What is it? Dragons?",
+      "ru": "Что там? Драконы? (Skyrim)"
+     },
+     {
+      "id": "games-7-30",
+      "en": "Got to thinking… maybe I'm the Dragonborn.",
+      "ru": "Вот думаю… а вдруг я Драконорождённый? (Skyrim)"
+     },
+     {
+      "id": "games-7-31",
+      "en": "Take care, traveler.",
+      "ru": "Береги себя, путник."
+     },
+     {
+      "id": "games-7-32",
+      "en": "Safe travels.",
+      "ru": "Счастливого пути."
+     },
+     {
+      "id": "games-7-33",
+      "en": "Die, monster!",
+      "ru": "Сдохни, чудовище!"
+     },
+     {
+      "id": "games-7-34",
+      "en": "For the king!",
+      "ru": "За короля!"
+     },
+     {
+      "id": "games-7-35",
+      "en": "Attack!",
+      "ru": "В атаку!"
+     },
+     {
+      "id": "games-7-36",
+      "en": "Hold your fire!",
+      "ru": "Прекратить огонь!"
+     },
+     {
+      "id": "games-7-37",
+      "en": "You cannot fast travel when enemies are nearby.",
+      "ru": "Нельзя быстро путешествовать, когда рядом враги."
+     },
+     {
+      "id": "games-7-38",
+      "en": "You cannot carry any more.",
+      "ru": "Вы не можете нести больше."
+     },
+     {
+      "id": "games-7-39",
+      "en": "Your health is low.",
+      "ru": "Здоровье на исходе."
+     },
+     {
+      "id": "games-7-40",
+      "en": "You have contracted a disease.",
+      "ru": "Вы подхватили болезнь."
+     },
+     {
+      "id": "games-7-41",
+      "en": "You are over-encumbered.",
+      "ru": "Вы перегружены."
+     }
+    ]
+   },
+   {
+    "id": "games-8",
+    "title": "RPG: магия, прокачка и добыча",
+    "items": [
+     {
+      "id": "games-8-0",
+      "en": "Level Up!",
+      "ru": "Новый уровень!"
+     },
+     {
+      "id": "games-8-1",
+      "en": "Choose a perk.",
+      "ru": "Выберите умение."
+     },
+     {
+      "id": "games-8-2",
+      "en": "Skill increased.",
+      "ru": "Навык повышен."
+     },
+     {
+      "id": "games-8-3",
+      "en": "New spell learned.",
+      "ru": "Изучено новое заклинание."
+     },
+     {
+      "id": "games-8-4",
+      "en": "Spell",
+      "ru": "Заклинание"
+     },
+     {
+      "id": "games-8-5",
+      "en": "Cast a spell",
+      "ru": "Наложить заклинание"
+     },
+     {
+      "id": "games-8-6",
+      "en": "Potion",
+      "ru": "Зелье"
+     },
+     {
+      "id": "games-8-7",
+      "en": "Healing potion",
+      "ru": "Зелье лечения"
+     },
+     {
+      "id": "games-8-8",
+      "en": "Poison",
+      "ru": "Яд"
+     },
+     {
+      "id": "games-8-9",
+      "en": "Antidote",
+      "ru": "Противоядие"
+     },
+     {
+      "id": "games-8-10",
+      "en": "Enchantment",
+      "ru": "Зачарование"
+     },
+     {
+      "id": "games-8-11",
+      "en": "Enchant",
+      "ru": "Зачаровать"
+     },
+     {
+      "id": "games-8-12",
+      "en": "Craft / Crafting",
+      "ru": "Создать / Создание предметов"
+     },
+     {
+      "id": "games-8-13",
+      "en": "Forge / Blacksmith",
+      "ru": "Кузница / Кузнец"
+     },
+     {
+      "id": "games-8-14",
+      "en": "Alchemy",
+      "ru": "Алхимия"
+     },
+     {
+      "id": "games-8-15",
+      "en": "Ingredients",
+      "ru": "Ингредиенты"
+     },
+     {
+      "id": "games-8-16",
+      "en": "Recipe",
+      "ru": "Рецепт"
+     },
+     {
+      "id": "games-8-17",
+      "en": "Ore / Ingot",
+      "ru": "Руда / Слиток"
+     },
+     {
+      "id": "games-8-18",
+      "en": "Leather",
+      "ru": "Кожа"
+     },
+     {
+      "id": "games-8-19",
+      "en": "Armor",
+      "ru": "Броня"
+     },
+     {
+      "id": "games-8-20",
+      "en": "Weapon",
+      "ru": "Оружие"
+     },
+     {
+      "id": "games-8-21",
+      "en": "Shield",
+      "ru": "Щит"
+     },
+     {
+      "id": "games-8-22",
+      "en": "Helmet",
+      "ru": "Шлем"
+     },
+     {
+      "id": "games-8-23",
+      "en": "Sword / Dagger",
+      "ru": "Меч / Кинжал"
+     },
+     {
+      "id": "games-8-24",
+      "en": "Bow and arrow",
+      "ru": "Лук и стрелы"
+     },
+     {
+      "id": "games-8-25",
+      "en": "Critical hit",
+      "ru": "Критический удар"
+     },
+     {
+      "id": "games-8-26",
+      "en": "Sneak attack",
+      "ru": "Скрытная атака"
+     },
+     {
+      "id": "games-8-27",
+      "en": "Stealth",
+      "ru": "Скрытность"
+     },
+     {
+      "id": "games-8-28",
+      "en": "Lockpick",
+      "ru": "Отмычка, взлом замка"
+     },
+     {
+      "id": "games-8-29",
+      "en": "Chest",
+      "ru": "Сундук"
+     },
+     {
+      "id": "games-8-30",
+      "en": "Loot",
+      "ru": "Добыча"
+     },
+     {
+      "id": "games-8-31",
+      "en": "Dungeon",
+      "ru": "Подземелье"
+     },
+     {
+      "id": "games-8-32",
+      "en": "Cave",
+      "ru": "Пещера"
+     },
+     {
+      "id": "games-8-33",
+      "en": "Ruins",
+      "ru": "Руины"
+     },
+     {
+      "id": "games-8-34",
+      "en": "Bandit",
+      "ru": "Разбойник"
+     },
+     {
+      "id": "games-8-35",
+      "en": "Dragon",
+      "ru": "Дракон"
+     },
+     {
+      "id": "games-8-36",
+      "en": "Undead",
+      "ru": "Нежить"
+     },
+     {
+      "id": "games-8-37",
+      "en": "Companion / Follower",
+      "ru": "Спутник / последователь"
+     },
+     {
+      "id": "games-8-38",
+      "en": "Merchant",
+      "ru": "Торговец"
+     },
+     {
+      "id": "games-8-39",
+      "en": "Guild / Faction",
+      "ru": "Гильдия / фракция"
+     }
+    ]
    }
   ]
  },
@@ -1358,6 +1941,423 @@ window.PHRASES_DATA = [
       "ru": "you · ты (безударно)"
      }
     ]
+   },
+   {
+    "id": "movies-6",
+    "title": "Фантастика: космос и технологии",
+    "items": [
+     {
+      "id": "movies-6-0",
+      "en": "A long time ago in a galaxy far, far away…",
+      "ru": "Давным-давно в далёкой-далёкой галактике…"
+     },
+     {
+      "id": "movies-6-1",
+      "en": "Space, the final frontier.",
+      "ru": "Космос — последний рубеж."
+     },
+     {
+      "id": "movies-6-2",
+      "en": "To boldly go where no man has gone before.",
+      "ru": "Смело идти туда, где не ступала нога человека."
+     },
+     {
+      "id": "movies-6-3",
+      "en": "May the Force be with you.",
+      "ru": "Да пребудет с тобой Сила."
+     },
+     {
+      "id": "movies-6-4",
+      "en": "The Force is strong with you.",
+      "ru": "Сила сильна в тебе."
+     },
+     {
+      "id": "movies-6-5",
+      "en": "Use the Force.",
+      "ru": "Используй Силу."
+     },
+     {
+      "id": "movies-6-6",
+      "en": "Do or do not. There is no try.",
+      "ru": "Делай или не делай. Попробовать — не вариант."
+     },
+     {
+      "id": "movies-6-7",
+      "en": "Fear is the path to the dark side.",
+      "ru": "Страх — путь на тёмную сторону."
+     },
+     {
+      "id": "movies-6-8",
+      "en": "I am your father.",
+      "ru": "Я твой отец."
+     },
+     {
+      "id": "movies-6-9",
+      "en": "Join me, and together we will rule the galaxy.",
+      "ru": "Присоединяйся ко мне, и вместе мы будем править галактикой."
+     },
+     {
+      "id": "movies-6-10",
+      "en": "Help me, Obi-Wan Kenobi. You're my only hope.",
+      "ru": "Помоги мне, Оби-Ван Кеноби. Ты моя последняя надежда."
+     },
+     {
+      "id": "movies-6-11",
+      "en": "Punch it!",
+      "ru": "Жми на газ! / Гони!"
+     },
+     {
+      "id": "movies-6-12",
+      "en": "Engage!",
+      "ru": "Вперёд! / Атакуем!"
+     },
+     {
+      "id": "movies-6-13",
+      "en": "Make it so.",
+      "ru": "Сделайте так."
+     },
+     {
+      "id": "movies-6-14",
+      "en": "Beam me up, Scotty.",
+      "ru": "Подними меня на борт, Скотти."
+     },
+     {
+      "id": "movies-6-15",
+      "en": "Resistance is futile.",
+      "ru": "Сопротивление бесполезно."
+     },
+     {
+      "id": "movies-6-16",
+      "en": "Live long and prosper.",
+      "ru": "Долгой жизни и процветания."
+     },
+     {
+      "id": "movies-6-17",
+      "en": "Houston, we have a problem.",
+      "ru": "Хьюстон, у нас проблема."
+     },
+     {
+      "id": "movies-6-18",
+      "en": "Take me to your leader.",
+      "ru": "Отведи меня к своему лидеру."
+     },
+     {
+      "id": "movies-6-19",
+      "en": "E.T. phone home.",
+      "ru": "И-Ти хочет позвонить домой."
+     },
+     {
+      "id": "movies-6-20",
+      "en": "Hasta la vista, baby.",
+      "ru": "До встречи, детка."
+     },
+     {
+      "id": "movies-6-21",
+      "en": "I'll be back.",
+      "ru": "Я ещё вернусь."
+     },
+     {
+      "id": "movies-6-22",
+      "en": "Come with me if you want to live.",
+      "ru": "Идём со мной, если хочешь жить."
+     },
+     {
+      "id": "movies-6-23",
+      "en": "There is no spoon.",
+      "ru": "Ложки нет."
+     },
+     {
+      "id": "movies-6-24",
+      "en": "Welcome to the real world.",
+      "ru": "Добро пожаловать в реальный мир."
+     },
+     {
+      "id": "movies-6-25",
+      "en": "Artificial intelligence",
+      "ru": "Искусственный интеллект"
+     },
+     {
+      "id": "movies-6-26",
+      "en": "Android / Robot",
+      "ru": "Андроид / робот"
+     },
+     {
+      "id": "movies-6-27",
+      "en": "Cyborg",
+      "ru": "Киборг"
+     },
+     {
+      "id": "movies-6-28",
+      "en": "Spaceship / Starship",
+      "ru": "Космический корабль"
+     },
+     {
+      "id": "movies-6-29",
+      "en": "Warp speed / Hyperspace",
+      "ru": "Варп-скорость / гиперпространство"
+     },
+     {
+      "id": "movies-6-30",
+      "en": "Set a course for…",
+      "ru": "Проложите курс к…"
+     },
+     {
+      "id": "movies-6-31",
+      "en": "Shields up!",
+      "ru": "Поднять щиты!"
+     },
+     {
+      "id": "movies-6-32",
+      "en": "Fire the engines!",
+      "ru": "Запустить двигатели!"
+     },
+     {
+      "id": "movies-6-33",
+      "en": "Life support",
+      "ru": "Система жизнеобеспечения"
+     },
+     {
+      "id": "movies-6-34",
+      "en": "Self-destruct sequence",
+      "ru": "Протокол самоуничтожения"
+     },
+     {
+      "id": "movies-6-35",
+      "en": "Abandon ship!",
+      "ru": "Покинуть корабль!"
+     },
+     {
+      "id": "movies-6-36",
+      "en": "System failure",
+      "ru": "Отказ системы"
+     },
+     {
+      "id": "movies-6-37",
+      "en": "Systems online.",
+      "ru": "Системы в сети."
+     },
+     {
+      "id": "movies-6-38",
+      "en": "Awaiting orders.",
+      "ru": "Жду приказов."
+     },
+     {
+      "id": "movies-6-39",
+      "en": "We have a signal.",
+      "ru": "Мы поймали сигнал."
+     },
+     {
+      "id": "movies-6-40",
+      "en": "This is the way.",
+      "ru": "Таков путь."
+     },
+     {
+      "id": "movies-6-41",
+      "en": "May the odds be ever in your favor.",
+      "ru": "Пусть удача всегда будет на твоей стороне."
+     },
+     {
+      "id": "movies-6-42",
+      "en": "With great power comes great responsibility.",
+      "ru": "С большой силой приходит большая ответственность."
+     }
+    ]
+   },
+   {
+    "id": "movies-7",
+    "title": "Фэнтези: магия и приключения",
+    "items": [
+     {
+      "id": "movies-7-0",
+      "en": "Once upon a time…",
+      "ru": "Однажды… / Жили-были…"
+     },
+     {
+      "id": "movies-7-1",
+      "en": "Long ago, in a land far away…",
+      "ru": "Давным-давно, в далёкой стране…"
+     },
+     {
+      "id": "movies-7-2",
+      "en": "In a hole in the ground there lived a hobbit.",
+      "ru": "В норе под землёй жил хоббит."
+     },
+     {
+      "id": "movies-7-3",
+      "en": "You shall not pass!",
+      "ru": "Ты не пройдёшь!"
+     },
+     {
+      "id": "movies-7-4",
+      "en": "My precious.",
+      "ru": "Моя прелесть."
+     },
+     {
+      "id": "movies-7-5",
+      "en": "One ring to rule them all.",
+      "ru": "Одно кольцо, чтобы править всеми."
+     },
+     {
+      "id": "movies-7-6",
+      "en": "Fly, you fools!",
+      "ru": "Бегите, глупцы!"
+     },
+     {
+      "id": "movies-7-7",
+      "en": "A wizard is never late.",
+      "ru": "Волшебник никогда не опаздывает."
+     },
+     {
+      "id": "movies-7-8",
+      "en": "Not all those who wander are lost.",
+      "ru": "Не все те, кто блуждает, заблудились."
+     },
+     {
+      "id": "movies-7-9",
+      "en": "Even the smallest person can change the course of the future.",
+      "ru": "Даже самый маленький может изменить будущее."
+     },
+     {
+      "id": "movies-7-10",
+      "en": "Winter is coming.",
+      "ru": "Зима близко."
+     },
+     {
+      "id": "movies-7-11",
+      "en": "The night is dark and full of terrors.",
+      "ru": "Ночь темна и полна ужасов."
+     },
+     {
+      "id": "movies-7-12",
+      "en": "You know nothing, Jon Snow.",
+      "ru": "Ты ничего не знаешь, Джон Сноу."
+     },
+     {
+      "id": "movies-7-13",
+      "en": "A Lannister always pays his debts.",
+      "ru": "Ланистер всегда платит по счетам."
+     },
+     {
+      "id": "movies-7-14",
+      "en": "Fire cannot kill a dragon.",
+      "ru": "Огонь не может убить дракона."
+     },
+     {
+      "id": "movies-7-15",
+      "en": "Valar morghulis.",
+      "ru": "Валар моргулис. (Все люди смертны.)"
+     },
+     {
+      "id": "movies-7-16",
+      "en": "You're a wizard, Harry.",
+      "ru": "Ты волшебник, Гарри."
+     },
+     {
+      "id": "movies-7-17",
+      "en": "The boy who lived.",
+      "ru": "Мальчик, который выжил."
+     },
+     {
+      "id": "movies-7-18",
+      "en": "The chosen one.",
+      "ru": "Избранный."
+     },
+     {
+      "id": "movies-7-19",
+      "en": "The prophecy foretold…",
+      "ru": "Пророчество гласило…"
+     },
+     {
+      "id": "movies-7-20",
+      "en": "The Dark Lord",
+      "ru": "Тёмный Лорд"
+     },
+     {
+      "id": "movies-7-21",
+      "en": "The ancient evil awakens.",
+      "ru": "Древнее зло пробуждается."
+     },
+     {
+      "id": "movies-7-22",
+      "en": "Magic is forbidden.",
+      "ru": "Магия под запретом."
+     },
+     {
+      "id": "movies-7-23",
+      "en": "The kingdom is in danger.",
+      "ru": "Королевству грозит опасность."
+     },
+     {
+      "id": "movies-7-24",
+      "en": "Save the princess.",
+      "ru": "Спаси принцессу."
+     },
+     {
+      "id": "movies-7-25",
+      "en": "Slay the dragon.",
+      "ru": "Убей дракона."
+     },
+     {
+      "id": "movies-7-26",
+      "en": "Break the curse.",
+      "ru": "Сними проклятие."
+     },
+     {
+      "id": "movies-7-27",
+      "en": "The spell is broken.",
+      "ru": "Чары разрушены."
+     },
+     {
+      "id": "movies-7-28",
+      "en": "The sword in the stone.",
+      "ru": "Меч в камне."
+     },
+     {
+      "id": "movies-7-29",
+      "en": "The Holy Grail.",
+      "ru": "Святой Грааль."
+     },
+     {
+      "id": "movies-7-30",
+      "en": "The knight in shining armor.",
+      "ru": "Рыцарь в сияющих доспехах."
+     },
+     {
+      "id": "movies-7-31",
+      "en": "Happily ever after.",
+      "ru": "И жили они долго и счастливо."
+     },
+     {
+      "id": "movies-7-32",
+      "en": "The end… or is it?",
+      "ru": "Конец… или нет?"
+     },
+     {
+      "id": "movies-7-33",
+      "en": "To be continued…",
+      "ru": "Продолжение следует…"
+     },
+     {
+      "id": "movies-7-34",
+      "en": "Dragon's egg / Dragonborn",
+      "ru": "Яйцо дракона / Драконорождённый"
+     },
+     {
+      "id": "movies-7-35",
+      "en": "An army of the dead.",
+      "ru": "Армия мёртвых."
+     },
+     {
+      "id": "movies-7-36",
+      "en": "The gate is sealed.",
+      "ru": "Врата запечатаны."
+     },
+     {
+      "id": "movies-7-37",
+      "en": "Only the worthy may pass.",
+      "ru": "Пройти может только достойный."
+     }
+    ]
    }
   ]
  },
@@ -1886,6 +2886,353 @@ window.PHRASES_DATA = [
       "id": "music-2-47",
       "en": "It's been a long time.",
       "ru": "Прошло много времени."
+     }
+    ]
+   },
+   {
+    "id": "music-3",
+    "title": "Fallout: New Vegas — хиты радио Нью-Вегаса",
+    "items": [
+     {
+      "id": "music-3-0",
+      "en": "How lucky can one guy be?",
+      "ru": "Как же одному парню так повезти? (Ain't That a Kick in the Head)"
+     },
+     {
+      "id": "music-3-1",
+      "en": "I kissed her and she kissed me",
+      "ru": "Я поцеловал её, и она поцеловала меня"
+     },
+     {
+      "id": "music-3-2",
+      "en": "Like the fella once said…",
+      "ru": "Как сказал один парень…"
+     },
+     {
+      "id": "music-3-3",
+      "en": "Ain't that a kick in the head?",
+      "ru": "Вот так поворот! (букв. «разве это не пинок по голове?»)"
+     },
+     {
+      "id": "music-3-4",
+      "en": "My head keeps spinning",
+      "ru": "Голова идёт кругом"
+     },
+     {
+      "id": "music-3-5",
+      "en": "I go to sleep and keep grinning",
+      "ru": "Засыпаю и всё равно улыбаюсь"
+     },
+     {
+      "id": "music-3-6",
+      "en": "If this is just the beginning…",
+      "ru": "Если это только начало…"
+     },
+     {
+      "id": "music-3-7",
+      "en": "My life is gonna be beautiful",
+      "ru": "Моя жизнь будет прекрасной"
+     },
+     {
+      "id": "music-3-8",
+      "en": "Blue moon, you saw me standing alone",
+      "ru": "Синяя луна, ты видела, как я стоял один (Blue Moon)"
+     },
+     {
+      "id": "music-3-9",
+      "en": "Without a dream in my heart",
+      "ru": "Без мечты в сердце"
+     },
+     {
+      "id": "music-3-10",
+      "en": "Without a love of my own",
+      "ru": "Без любимой (без своей любви)"
+     },
+     {
+      "id": "music-3-11",
+      "en": "You knew just what I was there for",
+      "ru": "Ты знала, зачем я там"
+     },
+     {
+      "id": "music-3-12",
+      "en": "Someone I really could care for",
+      "ru": "Кого-то, о ком я мог бы по-настоящему заботиться"
+     },
+     {
+      "id": "music-3-13",
+      "en": "To the town of Agua Fria rode a stranger one fine day",
+      "ru": "Однажды в город Агуа-Фриа въехал незнакомец (Big Iron)"
+     },
+     {
+      "id": "music-3-14",
+      "en": "Hardly spoke to folks around him",
+      "ru": "Почти не говорил с местными"
+     },
+     {
+      "id": "music-3-15",
+      "en": "He didn't have too much to say",
+      "ru": "Ему особо нечего было сказать"
+     },
+     {
+      "id": "music-3-16",
+      "en": "No one dared to ask his business",
+      "ru": "Никто не смел спросить, кто он и зачем"
+     },
+     {
+      "id": "music-3-17",
+      "en": "No one dared to make a slip",
+      "ru": "Никто не смел оступиться (ошибиться)"
+     },
+     {
+      "id": "music-3-18",
+      "en": "The stranger there among them had a big iron on his hip",
+      "ru": "У незнакомца среди них на бедре висел большой револьвер"
+     },
+     {
+      "id": "music-3-19",
+      "en": "Came a whisper from each lip",
+      "ru": "С каждой пары губ слетел шёпот"
+     },
+     {
+      "id": "music-3-20",
+      "en": "He's an outlaw loose and running",
+      "ru": "Он беглый преступник на свободе"
+     },
+     {
+      "id": "music-3-21",
+      "en": "He tried to match the ranger",
+      "ru": "Он попытался тягаться с рейнджером"
+     },
+     {
+      "id": "music-3-22",
+      "en": "With the big iron on his hip",
+      "ru": "С большим револьвером на бедре"
+     },
+     {
+      "id": "music-3-23",
+      "en": "I got spurs that jingle, jangle, jingle",
+      "ru": "У меня шпоры, что звенят-бренчат (Jingle Jangle Jingle)"
+     },
+     {
+      "id": "music-3-24",
+      "en": "As I go riding merrily along",
+      "ru": "Пока я весело скачу верхом"
+     },
+     {
+      "id": "music-3-25",
+      "en": "And they sing, \"Oh, ain't you glad you're single?\"",
+      "ru": "И они поют: «Разве ты не рад, что холост?»"
+     },
+     {
+      "id": "music-3-26",
+      "en": "And that song ain't so very far from wrong",
+      "ru": "И эта песня не так уж далека от правды"
+     },
+     {
+      "id": "music-3-27",
+      "en": "Play the guitar, play it again",
+      "ru": "Играй на гитаре, сыграй ещё раз (Johnny Guitar)"
+     },
+     {
+      "id": "music-3-28",
+      "en": "Play it again, my Johnny",
+      "ru": "Сыграй ещё раз, мой Джонни"
+     },
+     {
+      "id": "music-3-29",
+      "en": "Maybe you're cold, but you're so warm",
+      "ru": "Может, ты и холодный, но ты такой тёплый"
+     },
+     {
+      "id": "music-3-30",
+      "en": "Maybe I love you, maybe I don't",
+      "ru": "Может, я люблю тебя, а может, и нет"
+     },
+     {
+      "id": "music-3-31",
+      "en": "Maybe I'll leave you, maybe I won't",
+      "ru": "Может, я уйду от тебя, а может, и нет"
+     },
+     {
+      "id": "music-3-32",
+      "en": "Heartaches by the number",
+      "ru": "Сердечные раны — по счёту (Heartaches by the Number)"
+     },
+     {
+      "id": "music-3-33",
+      "en": "Troubles by the score",
+      "ru": "Беды — десятками"
+     },
+     {
+      "id": "music-3-34",
+      "en": "Every day you love me less",
+      "ru": "С каждым днём ты любишь меня всё меньше"
+     },
+     {
+      "id": "music-3-35",
+      "en": "Each day I love you more",
+      "ru": "А я люблю тебя всё больше"
+     },
+     {
+      "id": "music-3-36",
+      "en": "A love that I can't win",
+      "ru": "Любовь, которую мне не выиграть"
+     },
+     {
+      "id": "music-3-37",
+      "en": "The day that I stop counting",
+      "ru": "День, когда я перестану считать"
+     },
+     {
+      "id": "music-3-38",
+      "en": "That's the day my world will end",
+      "ru": "В тот день мой мир рухнет"
+     },
+     {
+      "id": "music-3-39",
+      "en": "Be sure it's true when you say \"I love you\"",
+      "ru": "Убедись, что это правда, когда говоришь «я люблю тебя» (It's a Sin to Tell a Lie)"
+     },
+     {
+      "id": "music-3-40",
+      "en": "It's a sin to tell a lie",
+      "ru": "Лгать — это грех"
+     },
+     {
+      "id": "music-3-41",
+      "en": "Millions of hearts have been broken",
+      "ru": "Миллионы сердец были разбиты"
+     },
+     {
+      "id": "music-3-42",
+      "en": "Just because these words were spoken",
+      "ru": "Только из-за этих сказанных слов"
+     },
+     {
+      "id": "music-3-43",
+      "en": "I love you, yes I do",
+      "ru": "Я люблю тебя, да, люблю"
+     },
+     {
+      "id": "music-3-44",
+      "en": "Love me as though there were no tomorrow",
+      "ru": "Люби меня так, будто завтра не наступит (Love Me as Though There Were No Tomorrow)"
+     },
+     {
+      "id": "music-3-45",
+      "en": "Take me out of this world tonight",
+      "ru": "Забери меня из этого мира этой ночью"
+     },
+     {
+      "id": "music-3-46",
+      "en": "Make each sorrow a thing of the past",
+      "ru": "Сделай каждую печаль делом прошлого"
+     },
+     {
+      "id": "music-3-47",
+      "en": "When an irresistible force such as you",
+      "ru": "Когда неодолимая сила вроде тебя… (Something's Gotta Give)"
+     },
+     {
+      "id": "music-3-48",
+      "en": "Meets an old immovable object like me",
+      "ru": "…встречает старый несдвигаемый объект вроде меня"
+     },
+     {
+      "id": "music-3-49",
+      "en": "You can bet as sure as you live",
+      "ru": "Можешь не сомневаться, пока жив"
+     },
+     {
+      "id": "music-3-50",
+      "en": "Something's gotta give",
+      "ru": "Что-то должно уступить"
+     },
+     {
+      "id": "music-3-51",
+      "en": "You had plenty money, 1922",
+      "ru": "У тебя было полно денег в 1922-м (Why Don't You Do Right?)"
+     },
+     {
+      "id": "music-3-52",
+      "en": "You let other women make a fool of you",
+      "ru": "Ты позволял другим женщинам водить себя за нос"
+     },
+     {
+      "id": "music-3-53",
+      "en": "Why don't you do right, like some other men do?",
+      "ru": "Почему ты не поступишь правильно, как другие мужчины?"
+     },
+     {
+      "id": "music-3-54",
+      "en": "Get out of here and get me some money too",
+      "ru": "Убирайся отсюда и принеси мне денег"
+     }
+    ]
+   },
+   {
+    "id": "music-4",
+    "title": "Fallout: New Vegas — Западное радио и DLC",
+    "items": [
+     {
+      "id": "music-4-0",
+      "en": "This is Mr. New Vegas, and I love you.",
+      "ru": "Это мистер Нью-Вегас, и я вас люблю. (фирменная фраза с радио Нью-Вегаса)"
+     },
+     {
+      "id": "music-4-1",
+      "en": "Where have you been all my life?",
+      "ru": "Где ты была всю мою жизнь? (Where Have You Been All My Life)"
+     },
+     {
+      "id": "music-4-2",
+      "en": "Sit and dream",
+      "ru": "Сиди и мечтай (Sit and Dream)"
+     },
+     {
+      "id": "music-4-3",
+      "en": "Let's ride into the sunset together",
+      "ru": "Давай уедем вместе в закат (Let's Ride Into the Sunset Together)"
+     },
+     {
+      "id": "music-4-4",
+      "en": "I'm movin' out",
+      "ru": "Я уезжаю / съезжаю (I'm Movin' Out)"
+     },
+     {
+      "id": "music-4-5",
+      "en": "Happy times",
+      "ru": "Счастливые времена (Happy Times)"
+     },
+     {
+      "id": "music-4-6",
+      "en": "Lone star",
+      "ru": "Одинокая звезда (Lone Star)"
+     },
+     {
+      "id": "music-4-7",
+      "en": "In the shadow of the valley",
+      "ru": "В тени долины (In the Shadow of the Valley)"
+     },
+     {
+      "id": "music-4-8",
+      "en": "Begin again",
+      "ru": "Начать заново (Begin Again — песня Веры Кейс из Dead Money)"
+     },
+     {
+      "id": "music-4-9",
+      "en": "Stars of the midnight range",
+      "ru": "Звёзды полуночного хребта (Stars of the Midnight Range)"
+     },
+     {
+      "id": "music-4-10",
+      "en": "Goin' under",
+      "ru": "Иду ко дну (Goin' Under)"
+     },
+     {
+      "id": "music-4-11",
+      "en": "I'm so blue",
+      "ru": "Мне так грустно (I'm So Blue)"
      }
     ]
    }
