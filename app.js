@@ -32,7 +32,7 @@
     return {
       progress: {},
       streak: { last: null, count: 0, today: null, todayKnown: 0, todayNew: 0 },
-      settings: { speak: true, direction: 'mix', goal: 10 }
+      settings: { speak: true, direction: 'mix', goal: 10, voiceURI: '' }
     };
   }
 
@@ -169,27 +169,126 @@
   // ===================== Озвучка =====================
   const hasTTS = typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
   let voices = [];
+  let speakTimer = null;
+
   function loadVoices() {
     if (!hasTTS) return;
     try { voices = window.speechSynthesis.getVoices() || []; } catch (e) { voices = []; }
   }
-  if (hasTTS) {
-    loadVoices();
-    try { window.speechSynthesis.addEventListener('voiceschanged', loadVoices); } catch (e) {}
+
+  // Английские голоса без дублей
+  function enVoices() {
+    const seen = {};
+    const list = [];
+    (voices || []).forEach(function (v) {
+      if (!/^en/i.test(String(v.lang || '').replace('_', '-'))) return;
+      const key = v.voiceURI || v.name;
+      if (!seen[key]) { seen[key] = 1; list.push(v); }
+    });
+    return list;
   }
-  function speak(text) {
+
+  // Оценка «человечности» голоса: нейросетевые и качественные — в приоритете
+  function voiceScore(v) {
+    const name = String((v.name || '') + ' ' + (v.voiceURI || ''));
+    const lang = String(v.lang || '').replace('_', '-');
+    let s = 0;
+    if (/^en-US/i.test(lang)) s += 20;
+    else if (/^en-GB/i.test(lang)) s += 17;
+    else if (/^en-(AU|CA|IE|NZ)/i.test(lang)) s += 12;
+    else s += 6;
+    if (/natural|neural/i.test(name)) s += 120;
+    if (/online/i.test(name)) s += 45;
+    if (/google\s+(us|uk)\s+english/i.test(name)) s += 70;
+    if (/samantha|aria|jenny|guy|ava|allison|serena|daniel|karen|moira|tessa|alex|sonia|ryan|libby/i.test(name)) s += 25;
+    if (/premium|enhanced|high|plus|wavenet/i.test(name)) s += 15;
+    if (/compact|espeak|festival|pico|robot/i.test(name)) s -= 40;
+    if (v.localService === false) s += 12;
+    return s;
+  }
+
+  function pickVoice() {
+    const list = enVoices();
+    if (!list.length) return null;
+    const want = S.settings.voiceURI;
+    if (want) {
+      const chosen = list.filter(function (x) { return (x.voiceURI || x.name) === want; })[0];
+      if (chosen) return chosen;
+    }
+    return list.slice().sort(function (a, b) { return voiceScore(b) - voiceScore(a); })[0];
+  }
+
+  function voiceLabelText() {
+    const v = pickVoice();
+    if (v) return (v.name || 'Голос по умолчанию');
+    return voices.length ? 'Английский голос не найден' : 'Определяем голоса…';
+  }
+
+  function updateVoiceLabel() {
+    const el = document.getElementById('voiceLabel');
+    if (el) el.textContent = voiceLabelText();
+  }
+
+  // Подготовка текста: паузы вместо слэшей, законченная интонация
+  function prepareSpeech(text) {
+    let t = String(text);
+    t = t.replace(/\s*\/\s*/g, ', ');
+    t = t.replace(/…/g, '...');
+    t = t.replace(/\s+/g, ' ').trim();
+    if (t && !/[.!?]$/.test(t)) t += '.';
+    return t;
+  }
+
+  function speak(text, opts) {
+    opts = opts || {};
     if (!hasTTS) { showToast('Озвучка недоступна на этом устройстве'); return; }
     try {
       const synth = window.speechSynthesis;
-      synth.cancel();
-      const u = new SpeechSynthesisUtterance(String(text).replace(/\s*\/\s*/g, ', '));
-      u.lang = 'en-US';
-      u.rate = 0.9;
-      const vs = (voices && voices.length) ? voices : synth.getVoices();
-      const v = vs.find(function (x) { return /^en[-_]US/i.test(x.lang); }) || vs.find(function (x) { return /^en/i.test(x.lang); });
-      if (v) u.voice = v;
-      synth.speak(u);
+      if (!voices.length) loadVoices();
+      if (synth.speaking || synth.pending) synth.cancel();
+      clearTimeout(speakTimer);
+      // Небольшая задержка после cancel(): на Android иначе речь может «проглатываться»
+      speakTimer = setTimeout(function () {
+        try {
+          const u = new SpeechSynthesisUtterance(prepareSpeech(text));
+          const v = pickVoice();
+          u.lang = (v && v.lang) ? v.lang : 'en-US';
+          if (v) u.voice = v;
+          u.rate = typeof opts.rate === 'number' ? opts.rate : 0.95;
+          u.pitch = 1;
+          u.volume = 1;
+          synth.speak(u);
+        } catch (e) {}
+      }, opts.immediate ? 0 : 70);
     } catch (e) {}
+  }
+
+  function cycleVoice() {
+    loadVoices();
+    const list = enVoices().sort(function (a, b) { return voiceScore(b) - voiceScore(a); });
+    if (!list.length) { showToast('На этом устройстве нет английских голосов'); return; }
+    if (list.length === 1) { showToast('Доступен только один английский голос: ' + (list[0].name || '')); speak('Hello! This is how I sound.', { immediate: true }); return; }
+    const cur = pickVoice();
+    const curKey = cur ? (cur.voiceURI || cur.name) : '';
+    const idx = Math.max(0, list.findIndex(function (x) { return (x.voiceURI || x.name) === curKey; }));
+    const next = list[(idx + 1) % list.length];
+    S.settings.voiceURI = next.voiceURI || next.name;
+    save();
+    updateVoiceLabel();
+    showToast('Голос: ' + (next.name || 'выбран'));
+    speak('Hello! This is how I sound. Ready to learn some English?', { immediate: true });
+  }
+
+  if (hasTTS) {
+    loadVoices();
+    try {
+      window.speechSynthesis.addEventListener('voiceschanged', function () {
+        loadVoices();
+        updateVoiceLabel();
+      });
+    } catch (e) {}
+    setTimeout(loadVoices, 600);
+    setTimeout(loadVoices, 1800);
   }
 
   // ===================== Состояние интерфейса =====================
@@ -297,6 +396,13 @@
         '<div class="settings-row">' +
           '<div class="label">Озвучивать фразы<small>Произносить английский голосом телефона</small></div>' +
           '<button class="switch' + (S.settings.speak ? ' on' : '') + '" data-act="toggle-speak" role="switch" aria-checked="' + (S.settings.speak ? 'true' : 'false') + '" aria-label="Озвучивание"><span class="sr"></span></button>' +
+        '</div>' +
+        '<div class="settings-row voice">' +
+          '<div class="label">Голос озвучки<small id="voiceLabel">' + esc(voiceLabelText()) + '</small></div>' +
+          '<div class="voice-btns">' +
+            '<button class="btn btn-ghost btn-sm" data-act="test-voice">▶ Пример</button>' +
+            '<button class="btn btn-ghost btn-sm" data-act="next-voice">Другой голос</button>' +
+          '</div>' +
         '</div>' +
         (!standalone ? (
           '<div class="settings-row">' +
@@ -756,7 +862,7 @@
             '<span class="acc-count">' + learned + ' / ' + sec.items.length + '</span>' +
             '<span class="acc-arrow">▼</span>' +
           '</button>' +
-          (open ? '<div class="acc-body">' + sec.items.map(phraseRow).join('') + '</div>' : '') +
+          (open ? '<div class="acc-body"><div class="acc-actions"><button class="btn btn-primary btn-sm" data-act="study-sec" data-sec="' + sec.id + '">🃏 Учить этот раздел · ' + sec.items.length + '</button></div>' + sec.items.map(phraseRow).join('') + '</div>' : '') +
         '</div>';
       });
     });
@@ -922,6 +1028,12 @@
         save();
         render();
         showToast(S.settings.speak ? 'Озвучка включена' : 'Озвучка выключена');
+        break;
+      case 'test-voice':
+        speak('Hello! Ready to learn some English?', { immediate: true });
+        break;
+      case 'next-voice':
+        cycleVoice();
         break;
       case 'install-app':
         if (deferredPrompt) {
